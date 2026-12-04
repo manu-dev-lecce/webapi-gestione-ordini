@@ -1,0 +1,16 @@
+[
+  {
+    "Id": 1,
+    "OrderNumber": "string",
+    "Total": 50.0,
+    "CreatedAt": "2025-07-30T17:30:52.1739566Z",
+    "CustomerId": 0
+  },
+  {
+    "Id": 2,
+    "OrderNumber": "323",
+    "Total": 50.0,
+    "CreatedAt": "2025-07-30T17:31:15.0325366Z",
+    "CustomerId": 2
+  }
+]

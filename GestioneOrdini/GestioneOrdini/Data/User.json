@@ -1,0 +1,20 @@
+[
+  {
+    "Id": 1,
+    "Username": "string",
+    "PasswordHash": "RzKH+CmNunFjqJeQiVj3wOrnM+JdLgJ5kuou3JvtL6g=",
+    "Role": 0
+  },
+  {
+    "Id": 2,
+    "Username": "manuel",
+    "PasswordHash": "RzKH+CmNunFjqJeQiVj3wOrnM+JdLgJ5kuou3JvtL6g=",
+    "Role": 0
+  },
+  {
+    "Id": 3,
+    "Username": "manuel2",
+    "PasswordHash": "4V6lo975x82PoV1bb2GxW4fns52EUnIPPRrLWWxirbA=",
+    "Role": 0
+  }
+]
